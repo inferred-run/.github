@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
   <img alt="Inferred. Infrastructure for AI that keeps improving." src="banner-light.svg" width="100%">
 </picture>
+</p>
 
 Inferred is building one place to run AI models and to train them, so agents can get better from the work they do.
 
